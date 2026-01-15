@@ -1,0 +1,107 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/simulation/modelsim
+vfrequency_scaler
+Z1 !s110 1748673182
+!i10b 1
+!s100 7M>NQjk1aEjPC>Te2J]>Y1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Ig[IE_g1CaAWQcD;Rb0:ZL0
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1748579241
+8/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/frequency_scaler.v
+F/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/frequency_scaler.v
+!i122 2
+L0 20 24
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1748673182.000000
+!s107 /home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/frequency_scaler.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code|/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/frequency_scaler.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work +incdir+/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code
+Z8 tCvgOpt 0
+vpwm_generator
+R1
+!i10b 1
+!s100 JHT<<m6zY63k7YNoU`6Va3
+R2
+IG3JF<o7mSlFBSV;<5VzRA1
+R3
+R0
+w1748614743
+8/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/pwm_generator.v
+F/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/pwm_generator.v
+!i122 1
+L0 19 34
+R4
+r1
+!s85 0
+31
+Z9 !s108 1748673181.000000
+!s107 /home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/pwm_generator.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code|/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/pwm_generator.v|
+!i113 1
+R6
+R7
+R8
+vt1a_fs_pwm_bdf
+!s110 1748673181
+!i10b 1
+!s100 N`oSk_RiE=[I=h4H^n<^Y0
+R2
+IoW_oKEONR0Eah`PKGD?^m0
+R3
+R0
+w1748432556
+8/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v
+F/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v
+!i122 0
+L0 20 35
+R4
+r1
+!s85 0
+31
+R9
+!s107 /home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code|/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/code/t1a_fs_pwm_bdf.v|
+!i113 1
+R6
+R7
+R8
+vtb
+R1
+!i10b 1
+!s100 =jSl53o6MIUkOM41K5DW53
+R2
+IN>Yb5L80Rc<DK3F34AQzm0
+R3
+R0
+w1721891708
+8/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/.test/tb.v
+F/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/.test/tb.v
+!i122 3
+L0 4 97
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/.test/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/.test|/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/.test/tb.v|
+!i113 1
+R6
+!s92 -vlog01compat -work work +incdir+/home/adi/e-yantra/t1a_fs_pwm_base/t1a_fs_pwm/.test
+R8
